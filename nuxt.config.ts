@@ -59,7 +59,8 @@ export default defineNuxtConfig({
   vite: {
     plugins: [tailwindcss()],
     optimizeDeps: {
-      include: ['@vue/devtools-core', '@vue/devtools-kit'],
+      // Bundle Vue Router's devtools API with its matching kit.
+      include: ['@vue/devtools-api'],
     },
   },
   css: ['~/assets/css/main.css', '~/assets/css/color-picker.css'],
